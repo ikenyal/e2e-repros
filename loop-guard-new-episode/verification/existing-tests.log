@@ -1,0 +1,10 @@
+packages/desktop/npm/darwin-x64          | [WARN] Unsupported platform: wanted: {"cpu":["x64"],"os":["darwin"],"libc":["any"]} (current: {"os":"darwin","cpu":"arm64","libc":"unknown"})
+packages/desktop/npm/win32-x64           | [WARN] Unsupported platform: wanted: {"cpu":["x64"],"os":["win32"],"libc":["any"]} (current: {"os":"darwin","cpu":"arm64","libc":"unknown"})
+
+ RUN  v5.1.2 <upstream>/packages/e2e
+
+
+ Test Files  2 passed (2)
+      Tests  56 passed (56)
+   Start at  08:08:19
+   Duration  357ms (tests 57%, import 26%, transform 15%, worker 1%)

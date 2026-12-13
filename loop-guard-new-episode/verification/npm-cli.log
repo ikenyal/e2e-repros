@@ -1,0 +1,63 @@
+
+> e2e-loop-guard-new-episode-repro@1.0.0 test
+> E2E_TELEMETRY_DISABLED=1 E2E_UPDATE_CHECK_DISABLED=1 e2e run --reporter list --output .e2e-repro
+
+
+ RUN  e2e v0.26.1 <repro>
+      run 01a271aa-8249-76fd-9fac-b95829946445 · targets: local
+      model local-repro/scripted-loop
+
+   ✓ repeat > agent.act "repeat" 43ms · 8 model calls
+   × |local| tests/notices.e2e.ts > repeat 50ms ai 960 tokens
+     → expected [4] to equal [4,8]
+   ✓ cycle > agent.act "cycle" 4ms · 10 model calls
+   × |local| tests/notices.e2e.ts > cycle 7ms ai 1.2k tokens
+     → expected [5] to equal [5,10]
+   ✓ differentTools > agent.act "differentTools" 3ms · 8 model calls
+   ✓ |local| tests/notices.e2e.ts > differentTools 4ms ai 960 tokens
+   ✓ differentInputs > agent.act "differentInputs" 2ms · 4 model calls
+   ✓ |local| tests/notices.e2e.ts > differentInputs 2ms ai 480 tokens
+ ❯ |local| tests/notices.e2e.ts (4 tests | 2 failed) 63ms ai 3.6k tokens
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |local| tests/notices.e2e.ts > repeat
+ASSERTION_FAILED: expected [4] to equal [4,8]
+ ❯ tests/notices.e2e.ts:14:35
+     12|     await agent.act(scenario);
+     13|     const evidence = JSON.parse(readFileSync(join(process.cwd(), 'evi…
+     14|     expect(evidence.warnedBefore).toEqual(expected);
+       |                                   ^
+     15|   });
+     16| }
+ ❯ trace .e2e-repro/results/notices-repeat-1b333b9ba53d6773/trace.md
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  |local| tests/notices.e2e.ts > cycle
+ASSERTION_FAILED: expected [5] to equal [5,10]
+ ❯ tests/notices.e2e.ts:14:35
+     12|     await agent.act(scenario);
+     13|     const evidence = JSON.parse(readFileSync(join(process.cwd(), 'evi…
+     14|     expect(evidence.warnedBefore).toEqual(expected);
+       |                                   ^
+     15|   });
+     16| }
+ ❯ trace .e2e-repro/results/notices-cycle-148ea9d2884de5f4/trace.md
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed | 0 passed (1)
+      Tests  2 failed | 2 passed (4)
+         AI  3.6k tokens · 30 model calls · local-repro/scripted-loop
+   Start at  08:08:49
+   Duration  333ms
+     Traces  .e2e-repro/results/ (2 pages, trace.md in each test's directory)
+
+     Failed  × |local| tests/notices.e2e.ts:14 > repeat
+               ASSERTION_FAILED: expected [4] to equal [4,8]
+               trace .e2e-repro/results/notices-repeat-1b333b9ba53d6773/trace.md
+             × |local| tests/notices.e2e.ts:14 > cycle
+               ASSERTION_FAILED: expected [5] to equal [5,10]
+               trace .e2e-repro/results/notices-cycle-148ea9d2884de5f4/trace.md

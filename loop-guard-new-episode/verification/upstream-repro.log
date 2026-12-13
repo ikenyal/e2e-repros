@@ -1,0 +1,63 @@
+packages/desktop/npm/darwin-x64          | [WARN] Unsupported platform: wanted: {"cpu":["x64"],"os":["darwin"],"libc":["any"]} (current: {"os":"darwin","cpu":"arm64","libc":"unknown"})
+packages/desktop/npm/win32-x64           | [WARN] Unsupported platform: wanted: {"cpu":["x64"],"os":["win32"],"libc":["any"]} (current: {"os":"darwin","cpu":"arm64","libc":"unknown"})
+
+ RUN  v5.1.2 <upstream>/packages/e2e
+
+ ❯ |unit| tests/unit/loop-guard-new-episode.test.ts (4 tests | 2 failed) 60ms
+   ❯ each repetition episode gets a loop notice (4)
+     × warns again for the same tool repeated on a different target 25ms
+     × warns again for a short cycle repeated on a different target 5ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  |unit| tests/unit/loop-guard-new-episode.test.ts > each repetition episode gets a loop notice > warns again for the same tool repeated on a different target
+AssertionError: expected [ 4 ] to deeply equal [ 4, 8 ]
+
+- Expected
++ Received
+
+  [
+    4,
+-   8,
+  ]
+
+ ❯ tests/unit/loop-guard-new-episode.test.ts:58:33
+     56|     expect(actual.result.status).toBe('passed');
+     57|     expect(actual.executed).toEqual(script);
+     58|     expect(actual.warnedBefore).toEqual([4, 8]);
+       |                                 ^
+     59|   });
+     60|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  |unit| tests/unit/loop-guard-new-episode.test.ts > each repetition episode gets a loop notice > warns again for a short cycle repeated on a different target
+AssertionError: expected [ 5 ] to deeply equal [ 5, 10 ]
+
+- Expected
++ Received
+
+  [
+    5,
+-   10,
+  ]
+
+ ❯ tests/unit/loop-guard-new-episode.test.ts:66:33
+     64|     expect(actual.result.status).toBe('passed');
+     65|     expect(actual.executed).toEqual(script);
+     66|     expect(actual.warnedBefore).toEqual([5, 10]);
+       |                                 ^
+     67|   });
+     68|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 2 passed (4)
+   Start at  08:08:12
+   Duration  315ms (tests 35%, import 33%, transform 31%, worker 1%)
+
+undefined
+<upstream>/packages/e2e:
+[ERR_PNPM_RECURSIVE_EXEC_FIRST_FAIL] Command failed with exit code 1: vitest run --project unit tests/unit/loop-guard-new-episode.test.ts

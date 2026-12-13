@@ -1,0 +1,29 @@
+{
+  "cycle": {
+    "scenario": "cycle",
+    "turns": 10,
+    "warnedBefore": [
+      5
+    ]
+  },
+  "differentInputs": {
+    "scenario": "differentInputs",
+    "turns": 4,
+    "warnedBefore": []
+  },
+  "differentTools": {
+    "scenario": "differentTools",
+    "turns": 8,
+    "warnedBefore": [
+      4,
+      8
+    ]
+  },
+  "repeat": {
+    "scenario": "repeat",
+    "turns": 8,
+    "warnedBefore": [
+      4
+    ]
+  }
+}
