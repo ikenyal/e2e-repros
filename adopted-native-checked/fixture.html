@@ -1,0 +1,35 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Adopted native checkbox state</title>
+<h1>Native checkbox state</h1>
+<iframe id="source" hidden></iframe>
+<p role="status" aria-label="Fixture">loading</p>
+<script>
+  const source = document.querySelector('#source');
+  const make = (owner, id, checked) => {
+    const input = owner.createElement('input');
+    input.type = 'checkbox';
+    input.id = id;
+    input.setAttribute('data-testid', id);
+    input.setAttribute('aria-label', id);
+    input.checked = checked;
+    return input;
+  };
+  const adopted = make(source.contentDocument, 'adopted-checked', true);
+  const unchecked = make(source.contentDocument, 'adopted-unchecked', false);
+  const native = make(document, 'native-checked', true);
+  const imported = document.importNode(adopted, true);
+  imported.id = 'imported-checked';
+  imported.setAttribute('data-testid', imported.id);
+  imported.setAttribute('aria-label', imported.id);
+  imported.checked = true;
+  const radio = source.contentDocument.createElement('input');
+  radio.type = 'radio';
+  radio.checked = true;
+  radio.id = 'adopted-radio';
+  radio.setAttribute('data-testid', radio.id);
+  radio.setAttribute('aria-label', radio.id);
+  // appendChild adopts across documents; the original prototypes stay attached.
+  document.body.append(native, adopted, unchecked, imported, radio);
+  document.querySelector('[role=status]').textContent = 'ready';
+</script>

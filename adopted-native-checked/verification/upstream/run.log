@@ -1,0 +1,59 @@
+
+> e2e-adopted-native-checked-repro@1.0.0 test
+> node run.mjs
+
+{
+  "exit": 1,
+  "results": [
+    {
+      "title": "control: the browser confirms ownership, checked state and prototypes",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "title": "control: an ordinary checked checkbox is checked",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "title": "control: an imported checked checkbox is checked",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "title": "control: an adopted unchecked checkbox is unchecked",
+      "status": "passed",
+      "errors": []
+    },
+    {
+      "title": "bug: role query finds the checked checkbox but toBeChecked disagrees",
+      "status": "failed",
+      "errors": [
+        {
+          "code": "ASSERTION_FAILED",
+          "message": "expect.toBeChecked failed\nlocator: getByRole(\"checkbox\", name: \"adopted-checked\", checked: true)\nexpected: checked\nobserved: default states (match count 1)"
+        }
+      ]
+    },
+    {
+      "title": "bug: a negative assertion falsely passes on a checked checkbox",
+      "status": "failed",
+      "errors": [
+        {
+          "code": "ASSERTION_FAILED",
+          "message": "not.toBeChecked must reject a checkbox the browser reports as checked: expected false to be true"
+        }
+      ]
+    },
+    {
+      "title": "bug: an adopted native radio is reported as unchecked too",
+      "status": "failed",
+      "errors": [
+        {
+          "code": "ASSERTION_FAILED",
+          "message": "expect.toBeChecked failed\nlocator: getByTestId(\"adopted-radio\")\nexpected: checked\nobserved: default states (match count 1)"
+        }
+      ]
+    }
+  ]
+}

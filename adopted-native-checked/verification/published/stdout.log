@@ -1,0 +1,1095 @@
+{
+  "schemaVersion": "report-1",
+  "run": {
+    "id": "01a271f6-5c5d-78be-a366-bc8e47deca4a",
+    "specVersion": "0.1",
+    "runner": {
+      "name": "e2e",
+      "version": "0.26.1"
+    },
+    "status": "failed",
+    "exitCode": 1,
+    "startedAt": "2026-12-14T00:31:41.261Z",
+    "finishedAt": "2026-12-14T00:31:44.931Z",
+    "durationMs": 3670,
+    "project": {
+      "id": "unportable-70b76356afc6f7174b423f7d65f5e524",
+      "configDigest": "1a93cbd6837bb26458493ff382c8cf013b743f8dc29bbf4b568f52c515a0cd50"
+    },
+    "environment": {
+      "ci": false,
+      "trustNoticeShown": false,
+      "os": "darwin 27.2.0",
+      "arch": "arm64",
+      "runtime": "node v26.13.1"
+    },
+    "vcs": {
+      "commit": "f65fead0b12fb17987837f5828d4451f999029bf",
+      "branch": "main",
+      "dirty": true
+    },
+    "targets": [
+      {
+        "id": "web",
+        "index": 0,
+        "platform": "web",
+        "baseOrigin": "http://127.0.0.1:55716",
+        "environment": "test",
+        "engine": {
+          "name": "web",
+          "version": "0.17.2",
+          "spiVersion": 1
+        },
+        "capabilities": [
+          "actions",
+          "artifacts",
+          "browser",
+          "computed-style",
+          "keyboard",
+          "location",
+          "observation",
+          "pointer",
+          "state",
+          "viewport-intersection"
+        ],
+        "artifactCapabilities": [
+          "screenshot",
+          "video"
+        ],
+        "stateCapability": true
+      }
+    ],
+    "serialGroups": [],
+    "results": [
+      {
+        "id": "b9e6aecde256ac65a1b861dfaa7761a525e02caf7f7a455d0f8046aa79908213",
+        "testId": "tests/repro.e2e.ts::control%3A%20the%20browser%20confirms%20ownership%2C%20checked%20state%20and%20prototypes",
+        "kind": "test",
+        "declarationIndex": 1,
+        "titlePath": [
+          "control: the browser confirms ownership, checked state and prototypes"
+        ],
+        "file": "tests/repro.e2e.ts",
+        "source": {
+          "file": "tests/repro.e2e.ts",
+          "line": 8,
+          "column": 1
+        },
+        "targetId": "web",
+        "platform": "web",
+        "agent": "default",
+        "repeat": 0,
+        "tags": [],
+        "selected": true,
+        "status": "passed",
+        "attempts": [
+          {
+            "id": "01a271f6-5fba-7160-8c1e-5e3d264a8412",
+            "index": 0,
+            "status": "passed",
+            "startedAt": "2026-12-14T00:31:41.498Z",
+            "durationMs": 1348,
+            "artifacts": [],
+            "secondaryErrors": [],
+            "cleanup": "complete",
+            "environment": {
+              "browser": "chromium 159.0.8154.6",
+              "user agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"
+            },
+            "steps": [
+              {
+                "id": "01a271f6-5fba-7160-8c1e-5e3d264a8412:0",
+                "index": 0,
+                "kind": "app",
+                "api": "app.open",
+                "label": "/",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:42.018Z",
+                "durationMs": 797,
+                "events": [],
+                "phase": "beforeEach",
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 4,
+                  "column": 13
+                }
+              },
+              {
+                "id": "01a271f6-5fba-7160-8c1e-5e3d264a8412:1",
+                "index": 1,
+                "kind": "assertion",
+                "api": "expect.toHaveText",
+                "label": "getByRole(\"status\", name: \"Fixture\")",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:42.816Z",
+                "durationMs": 26,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:42.816Z",
+                    "durationMs": 25,
+                    "status": "passed",
+                    "count": 1
+                  }
+                ],
+                "phase": "beforeEach",
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 5,
+                  "column": 55
+                }
+              },
+              {
+                "id": "01a271f6-5fba-7160-8c1e-5e3d264a8412:2",
+                "index": 2,
+                "kind": "resource",
+                "api": "browser.evaluate",
+                "label": "",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:42.842Z",
+                "durationMs": 2,
+                "events": [],
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 9,
+                  "column": 31
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cf52a1d2e36344f6d343d5e2894a2dee338a7bcbaf773bc3886a470ea2296138",
+        "testId": "tests/repro.e2e.ts::control%3A%20an%20ordinary%20checked%20checkbox%20is%20checked",
+        "kind": "test",
+        "declarationIndex": 2,
+        "titlePath": [
+          "control: an ordinary checked checkbox is checked"
+        ],
+        "file": "tests/repro.e2e.ts",
+        "source": {
+          "file": "tests/repro.e2e.ts",
+          "line": 24,
+          "column": 1
+        },
+        "targetId": "web",
+        "platform": "web",
+        "agent": "default",
+        "repeat": 0,
+        "tags": [],
+        "selected": true,
+        "status": "passed",
+        "attempts": [
+          {
+            "id": "01a271f6-6501-7f65-b35f-3ac5b0e3162b",
+            "index": 0,
+            "status": "passed",
+            "startedAt": "2026-12-14T00:31:42.849Z",
+            "durationMs": 338,
+            "artifacts": [],
+            "secondaryErrors": [],
+            "cleanup": "complete",
+            "environment": {
+              "browser": "chromium 159.0.8154.6",
+              "user agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"
+            },
+            "steps": [
+              {
+                "id": "01a271f6-6501-7f65-b35f-3ac5b0e3162b:0",
+                "index": 0,
+                "kind": "app",
+                "api": "app.open",
+                "label": "/",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:42.851Z",
+                "durationMs": 310,
+                "events": [],
+                "phase": "beforeEach",
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 4,
+                  "column": 13
+                }
+              },
+              {
+                "id": "01a271f6-6501-7f65-b35f-3ac5b0e3162b:1",
+                "index": 1,
+                "kind": "assertion",
+                "api": "expect.toHaveText",
+                "label": "getByRole(\"status\", name: \"Fixture\")",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:43.161Z",
+                "durationMs": 21,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:43.161Z",
+                    "durationMs": 21,
+                    "status": "passed",
+                    "count": 1
+                  }
+                ],
+                "phase": "beforeEach",
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 5,
+                  "column": 55
+                }
+              },
+              {
+                "id": "01a271f6-6501-7f65-b35f-3ac5b0e3162b:2",
+                "index": 2,
+                "kind": "assertion",
+                "api": "expect.toBeChecked",
+                "label": "getByTestId(\"native-checked\")",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:43.182Z",
+                "durationMs": 3,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:43.182Z",
+                    "durationMs": 3,
+                    "status": "passed",
+                    "count": 1
+                  }
+                ],
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 25,
+                  "column": 54
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "13256328fdaf1b0dfeeba2e8d7ba5556c6617b8b4a99bfd352559b8808ea6d0a",
+        "testId": "tests/repro.e2e.ts::control%3A%20an%20imported%20checked%20checkbox%20is%20checked",
+        "kind": "test",
+        "declarationIndex": 3,
+        "titlePath": [
+          "control: an imported checked checkbox is checked"
+        ],
+        "file": "tests/repro.e2e.ts",
+        "source": {
+          "file": "tests/repro.e2e.ts",
+          "line": 28,
+          "column": 1
+        },
+        "targetId": "web",
+        "platform": "web",
+        "agent": "default",
+        "repeat": 0,
+        "tags": [],
+        "selected": true,
+        "status": "passed",
+        "attempts": [
+          {
+            "id": "01a271f6-6653-7f75-acd1-fdc5887884fd",
+            "index": 0,
+            "status": "passed",
+            "startedAt": "2026-12-14T00:31:43.187Z",
+            "durationMs": 161,
+            "artifacts": [],
+            "secondaryErrors": [],
+            "cleanup": "complete",
+            "environment": {
+              "browser": "chromium 159.0.8154.6",
+              "user agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"
+            },
+            "steps": [
+              {
+                "id": "01a271f6-6653-7f75-acd1-fdc5887884fd:0",
+                "index": 0,
+                "kind": "app",
+                "api": "app.open",
+                "label": "/",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:43.190Z",
+                "durationMs": 133,
+                "events": [],
+                "phase": "beforeEach",
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 4,
+                  "column": 13
+                }
+              },
+              {
+                "id": "01a271f6-6653-7f75-acd1-fdc5887884fd:1",
+                "index": 1,
+                "kind": "assertion",
+                "api": "expect.toHaveText",
+                "label": "getByRole(\"status\", name: \"Fixture\")",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:43.324Z",
+                "durationMs": 20,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:43.324Z",
+                    "durationMs": 20,
+                    "status": "passed",
+                    "count": 1
+                  }
+                ],
+                "phase": "beforeEach",
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 5,
+                  "column": 55
+                }
+              },
+              {
+                "id": "01a271f6-6653-7f75-acd1-fdc5887884fd:2",
+                "index": 2,
+                "kind": "assertion",
+                "api": "expect.toBeChecked",
+                "label": "getByTestId(\"imported-checked\")",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:43.344Z",
+                "durationMs": 2,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:43.344Z",
+                    "durationMs": 2,
+                    "status": "passed",
+                    "count": 1
+                  }
+                ],
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 29,
+                  "column": 56
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "0aa2b9bc30a3dbf8ec7c154701cfcaeaa7e0fce0fbb175172a39d5a5cd84f31c",
+        "testId": "tests/repro.e2e.ts::control%3A%20an%20adopted%20unchecked%20checkbox%20is%20unchecked",
+        "kind": "test",
+        "declarationIndex": 4,
+        "titlePath": [
+          "control: an adopted unchecked checkbox is unchecked"
+        ],
+        "file": "tests/repro.e2e.ts",
+        "source": {
+          "file": "tests/repro.e2e.ts",
+          "line": 32,
+          "column": 1
+        },
+        "targetId": "web",
+        "platform": "web",
+        "agent": "default",
+        "repeat": 0,
+        "tags": [],
+        "selected": true,
+        "status": "passed",
+        "attempts": [
+          {
+            "id": "01a271f6-66f4-723b-94e4-964286739fa3",
+            "index": 0,
+            "status": "passed",
+            "startedAt": "2026-12-14T00:31:43.348Z",
+            "durationMs": 73,
+            "artifacts": [],
+            "secondaryErrors": [],
+            "cleanup": "complete",
+            "environment": {
+              "browser": "chromium 159.0.8154.6",
+              "user agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"
+            },
+            "steps": [
+              {
+                "id": "01a271f6-66f4-723b-94e4-964286739fa3:0",
+                "index": 0,
+                "kind": "app",
+                "api": "app.open",
+                "label": "/",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:43.350Z",
+                "durationMs": 47,
+                "events": [],
+                "phase": "beforeEach",
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 4,
+                  "column": 13
+                }
+              },
+              {
+                "id": "01a271f6-66f4-723b-94e4-964286739fa3:1",
+                "index": 1,
+                "kind": "assertion",
+                "api": "expect.toHaveText",
+                "label": "getByRole(\"status\", name: \"Fixture\")",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:43.397Z",
+                "durationMs": 20,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:43.397Z",
+                    "durationMs": 20,
+                    "status": "passed",
+                    "count": 1
+                  }
+                ],
+                "phase": "beforeEach",
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 5,
+                  "column": 55
+                }
+              },
+              {
+                "id": "01a271f6-66f4-723b-94e4-964286739fa3:2",
+                "index": 2,
+                "kind": "assertion",
+                "api": "expect.not.toBeChecked",
+                "label": "getByTestId(\"adopted-unchecked\")",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:43.417Z",
+                "durationMs": 1,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:43.418Z",
+                    "durationMs": 1,
+                    "status": "passed",
+                    "count": 1
+                  }
+                ],
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 33,
+                  "column": 61
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "636f8d05a0de0309ec3f15b4ca243569992927e78d007f6cce1e25cb7a8be9ad",
+        "testId": "tests/repro.e2e.ts::bug%3A%20role%20query%20finds%20the%20checked%20checkbox%20but%20toBeChecked%20disagrees",
+        "kind": "test",
+        "declarationIndex": 5,
+        "titlePath": [
+          "bug: role query finds the checked checkbox but toBeChecked disagrees"
+        ],
+        "file": "tests/repro.e2e.ts",
+        "source": {
+          "file": "tests/repro.e2e.ts",
+          "line": 36,
+          "column": 1
+        },
+        "targetId": "web",
+        "platform": "web",
+        "agent": "default",
+        "repeat": 0,
+        "tags": [],
+        "selected": true,
+        "status": "failed",
+        "attempts": [
+          {
+            "id": "01a271f6-673d-73ac-ba6e-1b674dbab4cd",
+            "index": 0,
+            "status": "failed",
+            "startedAt": "2026-12-14T00:31:43.421Z",
+            "durationMs": 675,
+            "artifacts": [
+              {
+                "id": "01a271f6-673d-73ac-ba6e-1b674dbab4cd:artifact:0",
+                "kind": "log",
+                "mediaType": "text/plain",
+                "redaction": "complete",
+                "producer": {
+                  "kind": "attempt"
+                },
+                "path": "repro-bug-role-query-finds-the-checked-636f8d05a0de0309/attempt-1/screen-at-failure.txt",
+                "size": 428,
+                "sha256": "c3326a3e171c3e535e39b8534f90bc9f394771a29a5e993390e93966a0cdc9f9"
+              },
+              {
+                "id": "01a271f6-673d-73ac-ba6e-1b674dbab4cd:artifact:1",
+                "kind": "screenshot",
+                "mediaType": "image/png",
+                "redaction": "complete",
+                "producer": {
+                  "kind": "attempt"
+                },
+                "path": "repro-bug-role-query-finds-the-checked-636f8d05a0de0309/attempt-1/screenshots/001-failure.png",
+                "size": 11502,
+                "sha256": "506ea50ebcec5640d00ada500644b8d805907f34bc19a1eee1ab1e67b76a71f6"
+              }
+            ],
+            "error": {
+              "category": "test",
+              "code": "ASSERTION_FAILED",
+              "message": "expect.toBeChecked failed\nlocator: getByRole(\"checkbox\", name: \"adopted-checked\")\nexpected: checked\nobserved: default states (match count 1)",
+              "retryable": false,
+              "phase": "body",
+              "details": {
+                "locator": "getByRole(\"checkbox\", name: \"adopted-checked\")",
+                "expected": "checked",
+                "observed": "default states",
+                "matches": 1
+              }
+            },
+            "secondaryErrors": [],
+            "cleanup": "complete",
+            "environment": {
+              "browser": "chromium 159.0.8154.6",
+              "user agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"
+            },
+            "failure": {
+              "url": "http://127.0.0.1:55716/",
+              "viewport": {
+                "width": 1280,
+                "height": 720
+              },
+              "nodes": 8,
+              "screen": "01a271f6-673d-73ac-ba6e-1b674dbab4cd:artifact:0",
+              "screenshot": "01a271f6-673d-73ac-ba6e-1b674dbab4cd:artifact:1"
+            },
+            "steps": [
+              {
+                "id": "01a271f6-673d-73ac-ba6e-1b674dbab4cd:0",
+                "index": 0,
+                "kind": "app",
+                "api": "app.open",
+                "label": "/",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:43.423Z",
+                "durationMs": 49,
+                "events": [],
+                "phase": "beforeEach",
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 4,
+                  "column": 13
+                }
+              },
+              {
+                "id": "01a271f6-673d-73ac-ba6e-1b674dbab4cd:1",
+                "index": 1,
+                "kind": "assertion",
+                "api": "expect.toHaveText",
+                "label": "getByRole(\"status\", name: \"Fixture\")",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:43.472Z",
+                "durationMs": 20,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:43.473Z",
+                    "durationMs": 19,
+                    "status": "passed",
+                    "count": 1
+                  }
+                ],
+                "phase": "beforeEach",
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 5,
+                  "column": 55
+                }
+              },
+              {
+                "id": "01a271f6-673d-73ac-ba6e-1b674dbab4cd:2",
+                "index": 2,
+                "kind": "assertion",
+                "api": "expect.toHaveCount",
+                "label": "getByRole(\"checkbox\", name: \"adopted-checked\")",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:43.492Z",
+                "durationMs": 2,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:43.492Z",
+                    "durationMs": 2,
+                    "status": "passed",
+                    "count": 1
+                  }
+                ],
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 38,
+                  "column": 25
+                }
+              },
+              {
+                "id": "01a271f6-673d-73ac-ba6e-1b674dbab4cd:3",
+                "index": 3,
+                "kind": "assertion",
+                "api": "expect.toBeChecked",
+                "label": "getByRole(\"checkbox\", name: \"adopted-checked\")",
+                "status": "failed",
+                "startedAt": "2026-12-14T00:31:43.494Z",
+                "durationMs": 508,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:43.494Z",
+                    "durationMs": 507,
+                    "status": "failed",
+                    "count": 7,
+                    "detail": "default states (1 match) x7"
+                  }
+                ],
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 39,
+                  "column": 25
+                },
+                "error": {
+                  "category": "test",
+                  "code": "ASSERTION_FAILED",
+                  "message": "expect.toBeChecked failed\nlocator: getByRole(\"checkbox\", name: \"adopted-checked\")\nexpected: checked\nobserved: default states (match count 1)",
+                  "retryable": false,
+                  "details": {
+                    "locator": "getByRole(\"checkbox\", name: \"adopted-checked\")",
+                    "expected": "checked",
+                    "observed": "default states",
+                    "matches": 1
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1f6d88de2d8747938a87e8148815cdaebbda613e2e65d519e0815a7af5a5bfe6",
+        "testId": "tests/repro.e2e.ts::bug%3A%20a%20negative%20assertion%20falsely%20passes%20on%20a%20checked%20checkbox",
+        "kind": "test",
+        "declarationIndex": 6,
+        "titlePath": [
+          "bug: a negative assertion falsely passes on a checked checkbox"
+        ],
+        "file": "tests/repro.e2e.ts",
+        "source": {
+          "file": "tests/repro.e2e.ts",
+          "line": 42,
+          "column": 1
+        },
+        "targetId": "web",
+        "platform": "web",
+        "agent": "default",
+        "repeat": 0,
+        "tags": [],
+        "selected": true,
+        "status": "failed",
+        "attempts": [
+          {
+            "id": "01a271f6-69e2-74b7-b4fa-9afd6ca0210b",
+            "index": 0,
+            "status": "failed",
+            "startedAt": "2026-12-14T00:31:44.098Z",
+            "durationMs": 137,
+            "artifacts": [
+              {
+                "id": "01a271f6-69e2-74b7-b4fa-9afd6ca0210b:artifact:0",
+                "kind": "log",
+                "mediaType": "text/plain",
+                "redaction": "complete",
+                "producer": {
+                  "kind": "attempt"
+                },
+                "path": "repro-bug-a-negative-assertion-falsely-1f6d88de2d874793/attempt-1/screen-at-failure.txt",
+                "size": 422,
+                "sha256": "302b5fa967f5b5b4765f219fc16c78cf5dcb5b112ca16e8ceb788da72e062c7e"
+              },
+              {
+                "id": "01a271f6-69e2-74b7-b4fa-9afd6ca0210b:artifact:1",
+                "kind": "screenshot",
+                "mediaType": "image/png",
+                "redaction": "complete",
+                "producer": {
+                  "kind": "attempt"
+                },
+                "path": "repro-bug-a-negative-assertion-falsely-1f6d88de2d874793/attempt-1/screenshots/001-failure.png",
+                "size": 11502,
+                "sha256": "506ea50ebcec5640d00ada500644b8d805907f34bc19a1eee1ab1e67b76a71f6"
+              }
+            ],
+            "error": {
+              "category": "test",
+              "code": "ASSERTION_FAILED",
+              "message": "not.toBeChecked must reject a checkbox the browser reports as checked: expected false to be true",
+              "retryable": false,
+              "phase": "body",
+              "source": {
+                "file": "tests/repro.e2e.ts",
+                "line": 51,
+                "column": 100
+              }
+            },
+            "secondaryErrors": [],
+            "cleanup": "complete",
+            "environment": {
+              "browser": "chromium 159.0.8154.6",
+              "user agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"
+            },
+            "failure": {
+              "url": "http://127.0.0.1:55716/",
+              "viewport": {
+                "width": 1280,
+                "height": 720
+              },
+              "nodes": 8,
+              "screen": "01a271f6-69e2-74b7-b4fa-9afd6ca0210b:artifact:0",
+              "screenshot": "01a271f6-69e2-74b7-b4fa-9afd6ca0210b:artifact:1"
+            },
+            "steps": [
+              {
+                "id": "01a271f6-69e2-74b7-b4fa-9afd6ca0210b:0",
+                "index": 0,
+                "kind": "app",
+                "api": "app.open",
+                "label": "/",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:44.100Z",
+                "durationMs": 45,
+                "events": [],
+                "phase": "beforeEach",
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 4,
+                  "column": 13
+                }
+              },
+              {
+                "id": "01a271f6-69e2-74b7-b4fa-9afd6ca0210b:1",
+                "index": 1,
+                "kind": "assertion",
+                "api": "expect.toHaveText",
+                "label": "getByRole(\"status\", name: \"Fixture\")",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:44.145Z",
+                "durationMs": 20,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:44.145Z",
+                    "durationMs": 20,
+                    "status": "passed",
+                    "count": 1
+                  }
+                ],
+                "phase": "beforeEach",
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 5,
+                  "column": 55
+                }
+              },
+              {
+                "id": "01a271f6-69e2-74b7-b4fa-9afd6ca0210b:2",
+                "index": 2,
+                "kind": "assertion",
+                "api": "expect.not.toBeChecked",
+                "label": "getByTestId(\"adopted-checked\")",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:44.165Z",
+                "durationMs": 1,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:44.166Z",
+                    "durationMs": 1,
+                    "status": "passed",
+                    "count": 1
+                  }
+                ],
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 46,
+                  "column": 31
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "65e8eb3b4054cb612a7862dc09d9a0aa46811b299b984716265fb715f322cb74",
+        "testId": "tests/repro.e2e.ts::bug%3A%20an%20adopted%20native%20radio%20is%20reported%20as%20unchecked%20too",
+        "kind": "test",
+        "declarationIndex": 7,
+        "titlePath": [
+          "bug: an adopted native radio is reported as unchecked too"
+        ],
+        "file": "tests/repro.e2e.ts",
+        "source": {
+          "file": "tests/repro.e2e.ts",
+          "line": 54,
+          "column": 1
+        },
+        "targetId": "web",
+        "platform": "web",
+        "agent": "default",
+        "repeat": 0,
+        "tags": [],
+        "selected": true,
+        "status": "failed",
+        "attempts": [
+          {
+            "id": "01a271f6-6a6d-7db8-9dd4-f6011d801b94",
+            "index": 0,
+            "status": "failed",
+            "startedAt": "2026-12-14T00:31:44.237Z",
+            "durationMs": 668,
+            "artifacts": [
+              {
+                "id": "01a271f6-6a6d-7db8-9dd4-f6011d801b94:artifact:0",
+                "kind": "log",
+                "mediaType": "text/plain",
+                "redaction": "complete",
+                "producer": {
+                  "kind": "attempt"
+                },
+                "path": "repro-bug-an-adopted-native-radio-is-65e8eb3b4054cb61/attempt-1/screen-at-failure.txt",
+                "size": 428,
+                "sha256": "07278bd3380774da69793938f2b1c229969929945ed2952bd598013682548f35"
+              },
+              {
+                "id": "01a271f6-6a6d-7db8-9dd4-f6011d801b94:artifact:1",
+                "kind": "screenshot",
+                "mediaType": "image/png",
+                "redaction": "complete",
+                "producer": {
+                  "kind": "attempt"
+                },
+                "path": "repro-bug-an-adopted-native-radio-is-65e8eb3b4054cb61/attempt-1/screenshots/001-failure.png",
+                "size": 11502,
+                "sha256": "506ea50ebcec5640d00ada500644b8d805907f34bc19a1eee1ab1e67b76a71f6"
+              }
+            ],
+            "error": {
+              "category": "test",
+              "code": "ASSERTION_FAILED",
+              "message": "expect.toBeChecked failed\nlocator: getByTestId(\"adopted-radio\")\nexpected: checked\nobserved: default states (match count 1)",
+              "retryable": false,
+              "phase": "body",
+              "details": {
+                "locator": "getByTestId(\"adopted-radio\")",
+                "expected": "checked",
+                "observed": "default states",
+                "matches": 1
+              },
+              "source": {
+                "file": "tests/repro.e2e.ts",
+                "line": 56,
+                "column": 3
+              }
+            },
+            "secondaryErrors": [],
+            "cleanup": "complete",
+            "environment": {
+              "browser": "chromium 159.0.8154.6",
+              "user agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.8154.6 Safari/537.36"
+            },
+            "failure": {
+              "url": "http://127.0.0.1:55716/",
+              "viewport": {
+                "width": 1280,
+                "height": 720
+              },
+              "nodes": 8,
+              "screen": "01a271f6-6a6d-7db8-9dd4-f6011d801b94:artifact:0",
+              "screenshot": "01a271f6-6a6d-7db8-9dd4-f6011d801b94:artifact:1"
+            },
+            "steps": [
+              {
+                "id": "01a271f6-6a6d-7db8-9dd4-f6011d801b94:0",
+                "index": 0,
+                "kind": "app",
+                "api": "app.open",
+                "label": "/",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:44.239Z",
+                "durationMs": 61,
+                "events": [],
+                "phase": "beforeEach",
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 4,
+                  "column": 13
+                }
+              },
+              {
+                "id": "01a271f6-6a6d-7db8-9dd4-f6011d801b94:1",
+                "index": 1,
+                "kind": "assertion",
+                "api": "expect.toHaveText",
+                "label": "getByRole(\"status\", name: \"Fixture\")",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:44.301Z",
+                "durationMs": 23,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:44.301Z",
+                    "durationMs": 23,
+                    "status": "passed",
+                    "count": 1
+                  }
+                ],
+                "phase": "beforeEach",
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 5,
+                  "column": 55
+                }
+              },
+              {
+                "id": "01a271f6-6a6d-7db8-9dd4-f6011d801b94:2",
+                "index": 2,
+                "kind": "assertion",
+                "api": "expect.toHaveCount",
+                "label": "getByRole(\"radio\", name: \"adopted-radio\")",
+                "status": "passed",
+                "startedAt": "2026-12-14T00:31:44.324Z",
+                "durationMs": 2,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:44.324Z",
+                    "durationMs": 2,
+                    "status": "passed",
+                    "count": 1
+                  }
+                ],
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 55,
+                  "column": 85
+                }
+              },
+              {
+                "id": "01a271f6-6a6d-7db8-9dd4-f6011d801b94:3",
+                "index": 3,
+                "kind": "assertion",
+                "api": "expect.toBeChecked",
+                "label": "getByTestId(\"adopted-radio\")",
+                "status": "failed",
+                "startedAt": "2026-12-14T00:31:44.326Z",
+                "durationMs": 506,
+                "events": [
+                  {
+                    "kind": "poll",
+                    "name": "expect",
+                    "startedAt": "2026-12-14T00:31:44.326Z",
+                    "durationMs": 506,
+                    "status": "failed",
+                    "count": 8,
+                    "detail": "default states (1 match) x8"
+                  }
+                ],
+                "artifacts": [],
+                "source": {
+                  "file": "tests/repro.e2e.ts",
+                  "line": 56,
+                  "column": 53
+                },
+                "error": {
+                  "category": "test",
+                  "code": "ASSERTION_FAILED",
+                  "message": "expect.toBeChecked failed\nlocator: getByTestId(\"adopted-radio\")\nexpected: checked\nobserved: default states (match count 1)",
+                  "retryable": false,
+                  "details": {
+                    "locator": "getByTestId(\"adopted-radio\")",
+                    "expected": "checked",
+                    "observed": "default states",
+                    "matches": 1
+                  },
+                  "source": {
+                    "file": "tests/repro.e2e.ts",
+                    "line": 56,
+                    "column": 3
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "errors": [],
+    "summary": {
+      "discovered": 7,
+      "selected": 7,
+      "executed": 7,
+      "passed": 4,
+      "failed": 3,
+      "interrupted": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "limits": {
+      "maxAgentContextBytes": 16384,
+      "maxLedgerBytes": 8192,
+      "maxObservationBytes": 262144,
+      "maxEventsPerStep": 1000,
+      "maxModelTokensPerCall": 64000
+    },
+    "usage": {
+      "discoveredResults": 7,
+      "maxAgentContextBytes": 0,
+      "maxLedgerBytes": 0,
+      "maxObservationBytes": 0,
+      "artifactBytes": 35784,
+      "downloads": 0,
+      "events": 15,
+      "modelTokens": 0,
+      "maxModelCallsInStep": 0,
+      "maxActionStepsInStep": 0
+    }
+  }
+}

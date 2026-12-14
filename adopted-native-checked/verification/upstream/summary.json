@@ -1,0 +1,247 @@
+{
+  "mode": "upstream",
+  "node": "v26.13.1",
+  "exit": 1,
+  "runErrors": [],
+  "results": [
+    {
+      "title": "control: the browser confirms ownership, checked state and prototypes",
+      "status": "passed",
+      "errors": [],
+      "steps": [
+        {
+          "api": "app.open",
+          "status": "passed",
+          "label": "/"
+        },
+        {
+          "api": "expect.toHaveText",
+          "status": "passed",
+          "label": "getByRole(\"status\", name: \"Fixture\")"
+        },
+        {
+          "api": "context.evaluate",
+          "status": "passed",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "title": "control: an ordinary checked checkbox is checked",
+      "status": "passed",
+      "errors": [],
+      "steps": [
+        {
+          "api": "app.open",
+          "status": "passed",
+          "label": "/"
+        },
+        {
+          "api": "expect.toHaveText",
+          "status": "passed",
+          "label": "getByRole(\"status\", name: \"Fixture\")"
+        },
+        {
+          "api": "expect.toBeChecked",
+          "status": "passed",
+          "label": "getByTestId(\"native-checked\")"
+        }
+      ]
+    },
+    {
+      "title": "control: an imported checked checkbox is checked",
+      "status": "passed",
+      "errors": [],
+      "steps": [
+        {
+          "api": "app.open",
+          "status": "passed",
+          "label": "/"
+        },
+        {
+          "api": "expect.toHaveText",
+          "status": "passed",
+          "label": "getByRole(\"status\", name: \"Fixture\")"
+        },
+        {
+          "api": "expect.toBeChecked",
+          "status": "passed",
+          "label": "getByTestId(\"imported-checked\")"
+        }
+      ]
+    },
+    {
+      "title": "control: an adopted unchecked checkbox is unchecked",
+      "status": "passed",
+      "errors": [],
+      "steps": [
+        {
+          "api": "app.open",
+          "status": "passed",
+          "label": "/"
+        },
+        {
+          "api": "expect.toHaveText",
+          "status": "passed",
+          "label": "getByRole(\"status\", name: \"Fixture\")"
+        },
+        {
+          "api": "expect.not.toBeChecked",
+          "status": "passed",
+          "label": "getByTestId(\"adopted-unchecked\")"
+        }
+      ]
+    },
+    {
+      "title": "bug: role query finds the checked checkbox but toBeChecked disagrees",
+      "status": "failed",
+      "errors": [
+        {
+          "category": "test",
+          "code": "ASSERTION_FAILED",
+          "message": "expect.toBeChecked failed\nlocator: getByRole(\"checkbox\", name: \"adopted-checked\", checked: true)\nexpected: checked\nobserved: default states (match count 1)",
+          "retryable": false,
+          "phase": "body",
+          "details": {
+            "locator": "getByRole(\"checkbox\", name: \"adopted-checked\", checked: true)",
+            "expected": "checked",
+            "observed": "default states",
+            "matches": 1
+          },
+          "source": {
+            "file": "tests/repro.e2e.ts",
+            "line": 39,
+            "column": 3
+          }
+        }
+      ],
+      "steps": [
+        {
+          "api": "app.open",
+          "status": "passed",
+          "label": "/"
+        },
+        {
+          "api": "expect.toHaveText",
+          "status": "passed",
+          "label": "getByRole(\"status\", name: \"Fixture\")"
+        },
+        {
+          "api": "expect.toHaveCount",
+          "status": "passed",
+          "label": "getByRole(\"checkbox\", name: \"adopted-checked\", checked: true)"
+        },
+        {
+          "api": "expect.toBeChecked",
+          "status": "failed",
+          "label": "getByRole(\"checkbox\", name: \"adopted-checked\", checked: true)",
+          "error": {
+            "category": "test",
+            "code": "ASSERTION_FAILED",
+            "message": "expect.toBeChecked failed\nlocator: getByRole(\"checkbox\", name: \"adopted-checked\", checked: true)\nexpected: checked\nobserved: default states (match count 1)",
+            "retryable": false,
+            "details": {
+              "locator": "getByRole(\"checkbox\", name: \"adopted-checked\", checked: true)",
+              "expected": "checked",
+              "observed": "default states",
+              "matches": 1
+            },
+            "source": {
+              "file": "tests/repro.e2e.ts",
+              "line": 39,
+              "column": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "bug: a negative assertion falsely passes on a checked checkbox",
+      "status": "failed",
+      "errors": [
+        {
+          "category": "test",
+          "code": "ASSERTION_FAILED",
+          "message": "not.toBeChecked must reject a checkbox the browser reports as checked: expected false to be true",
+          "retryable": false,
+          "phase": "body",
+          "source": {
+            "file": "tests/repro.e2e.ts",
+            "line": 51,
+            "column": 100
+          }
+        }
+      ],
+      "steps": [
+        {
+          "api": "app.open",
+          "status": "passed",
+          "label": "/"
+        },
+        {
+          "api": "expect.toHaveText",
+          "status": "passed",
+          "label": "getByRole(\"status\", name: \"Fixture\")"
+        },
+        {
+          "api": "expect.not.toBeChecked",
+          "status": "passed",
+          "label": "getByTestId(\"adopted-checked\")"
+        }
+      ]
+    },
+    {
+      "title": "bug: an adopted native radio is reported as unchecked too",
+      "status": "failed",
+      "errors": [
+        {
+          "category": "test",
+          "code": "ASSERTION_FAILED",
+          "message": "expect.toBeChecked failed\nlocator: getByTestId(\"adopted-radio\")\nexpected: checked\nobserved: default states (match count 1)",
+          "retryable": false,
+          "phase": "body",
+          "details": {
+            "locator": "getByTestId(\"adopted-radio\")",
+            "expected": "checked",
+            "observed": "default states",
+            "matches": 1
+          }
+        }
+      ],
+      "steps": [
+        {
+          "api": "app.open",
+          "status": "passed",
+          "label": "/"
+        },
+        {
+          "api": "expect.toHaveText",
+          "status": "passed",
+          "label": "getByRole(\"status\", name: \"Fixture\")"
+        },
+        {
+          "api": "expect.toHaveCount",
+          "status": "passed",
+          "label": "getByRole(\"radio\", name: \"adopted-radio\", checked: true)"
+        },
+        {
+          "api": "expect.toBeChecked",
+          "status": "failed",
+          "label": "getByTestId(\"adopted-radio\")",
+          "error": {
+            "category": "test",
+            "code": "ASSERTION_FAILED",
+            "message": "expect.toBeChecked failed\nlocator: getByTestId(\"adopted-radio\")\nexpected: checked\nobserved: default states (match count 1)",
+            "retryable": false,
+            "details": {
+              "locator": "getByTestId(\"adopted-radio\")",
+              "expected": "checked",
+              "observed": "default states",
+              "matches": 1
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
